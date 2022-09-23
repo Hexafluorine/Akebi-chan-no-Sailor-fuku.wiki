@@ -14,7 +14,7 @@ Please select **Desktop development with C++** when installing VS2022.。
 2. Select **Clone a repository**.
 ![](https://i.imgur.com/5jBsqWA.png)
 3. Enter Akebi-GC's repo location and choose a folder you like to save all the files. `https://github.com/Taiga74164/Akebi-chan-no-Sailor-fuku.git`
-![](https://i.imgur.com/laCAdv1.png)
+![](https://i.imgur.com/uyMzjFJ.png)
 4. Open solution `akebi-gc.sln` and `Build -> Build solution`. **It takes few minutes to complete.**
 ![](https://i.imgur.com/Vp4xXcZ.png)
 5. Select **remote branch** to chinese or beta if you are ruuning chinese version of genshin`(yuanshen.exe)` or beta. 
@@ -44,7 +44,7 @@ To update Akebi-GC, click on the arrow icon and select pull to sync changes on g
 2. 選擇 **複製存放庫(Clone a repository)**.
 ![](https://i.imgur.com/5jBsqWA.png)
 3. 輸入 Akebi-GC 的存放庫位置，並選擇一個資料夾作為檔案儲存的地方。 `https://github.com/Taiga74164/Akebi-chan-no-Sailor-fuku.git`
-![](https://i.imgur.com/laCAdv1.png)
+![](https://i.imgur.com/uyMzjFJ.png)
 4. 打開解決方案 `akebi-gc.sln` 並編譯 `建置 -> 建置方案`。 **可能需要幾分鐘的時間。**
 ![](https://i.imgur.com/Vp4xXcZ.png)
 5. 如果您的原神**不是國際服**，請在右下角master，點擊遠端(Remote)的地方選擇分支，**國服選Chinese**，測試服依照版本選擇。
@@ -74,7 +74,7 @@ To update Akebi-GC, click on the arrow icon and select pull to sync changes on g
 2. 选择 **克隆存储库(Clone a repository)**.
 ![](https://i.imgur.com/5jBsqWA.png)
 3. 输入 Akebi-GC 的存储库位置，并选择一个文件夹作为档案储存的地方。 `https://github.com/Taiga74164/Akebi-chan-no-Sailor-fuku.git`
-![](https://i.imgur.com/laCAdv1.png)
+![](https://i.imgur.com/uyMzjFJ.png)
 4. 打开解决方案 `akebi-gc.sln` 并编译 `生成 -> 生成解决方案`。 **可能需要几分钟的时间。 **
 ![](https://i.imgur.com/Vp4xXcZ.png)
 5. 如果您的原神**不是国际服**，请在右下角master，点击远端(Remote)的地方选择分支，**国服选Chinese**，测试服依照版本选择。
